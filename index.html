@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sirus Ads Reporting</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#222}a{color:#1a5fb4}</style>
+</head>
+<body>
+<h1>Sirus Ads Reporting</h1>
+<p>Sirus Ads Reporting is an internal, single-user command-line tool. It reads advertising performance statistics (impressions, clicks, cost, conversions) from Google Ads accounts that the user already manages, using the Google Ads API with read-only queries.</p>
+<p>The tool does not create, modify or delete campaigns, ads, budgets or any other account settings. It is not offered to the public and has no user registration.</p>
+<p>How it works:</p>
+<ul>
+<li>The user signs in with their own Google account and grants access to Google Ads (scope <code>https://www.googleapis.com/auth/adwords</code>).</li>
+<li>The OAuth refresh token is stored only on the user's own computer.</li>
+<li>Reports are downloaded on demand and processed locally for campaign performance analysis.</li>
+</ul>
+<p><a href="privacy.html">Privacy Policy</a></p>
+</body>
+</html>
